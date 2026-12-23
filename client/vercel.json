@@ -1,0 +1,25 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://demo-news-dphl.onrender.com/api/:path*"
+    },
+    {
+      "source": "/media/:path*",
+      "destination": "https://demo-news-dphl.onrender.com/media/:path*"
+    },
+    {
+      "source": "/sitemap.xml",
+      "destination": "https://demo-news-dphl.onrender.com/sitemap.xml"
+    },
+    {
+      "source": "/news-sitemap.xml",
+      "destination": "https://demo-news-dphl.onrender.com/news-sitemap.xml"
+    },
+    {
+      "source": "/robots.txt",
+      "destination": "https://demo-news-dphl.onrender.com/robots.txt"
+    }
+  ]
+}
